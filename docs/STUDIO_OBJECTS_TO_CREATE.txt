@@ -1,0 +1,38 @@
+﻿Create these manually in Roblox Studio Explorer:
+
+ReplicatedStorage
+  Shared
+    Configs
+    Util
+  Remotes
+
+ServerScriptService
+  Services
+  Main
+
+StarterPlayer
+  StarterPlayerScripts
+    UIController
+
+Workspace
+  Ignore
+
+Then paste/import these files from the repo:
+
+ReplicatedStorage > Shared > Configs
+  src\ReplicatedStorage\Shared\Configs\*.lua
+
+ReplicatedStorage > Shared > Util
+  src\ReplicatedStorage\Shared\Util\*.lua
+
+ServerScriptService > Services
+  src\ServerScriptService\Services\*.lua
+
+ServerScriptService > Main
+  src\ServerScriptService\Main.server.lua
+
+StarterPlayer > StarterPlayerScripts > UIController
+  src\StarterPlayer\StarterPlayerScripts\UIController.client.lua
+
+Also enable:
+Home > Game Settings > Security > Enable Studio Access to API Services
